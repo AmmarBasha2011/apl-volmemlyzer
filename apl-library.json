@@ -1,20 +1,20 @@
 {
-  "name": "volmemlyzer",
-  "package": "volmemlyzer",
-  "version": "1.0.0",
-  "title": "مكتبة volmemlyzer للغة APL",
-  "description": "مكتبة volmemlyzer للغة APL. كلمات عربية للغة APL تلف حزمة volmemlyzer.",
-  "entry": "volmemlyzer_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "volmemlyzer"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "volmemlyzer"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-volmemlyzer"
+ "name": "volmemlyzer",
+ "package": "volmemlyzer",
+ "version": "1.0.0",
+ "title": "مكتبة volmemlyzer للغة APL",
+ "description": "تحليل ذاكرة الأنظمة الجنائي بأسماء عربية: الإضافات والميزات.",
+ "entry": "volmemlyzer_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "volmemlyzer"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "volmemlyzer"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-volmemlyzer"
 }
