@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة volmemlyzer للغة APL
 
 مكتبة volmemlyzer للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `volmemlyzer`.
